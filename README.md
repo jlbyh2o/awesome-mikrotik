@@ -58,6 +58,7 @@ MikroTik provides a range of networking hardware and software solutions. This re
 
 ## Scripts
 
+- [LBW Wizard](https://github.com/NedualV/lbw-wizard) - Interactive wizard (bash and native Windows PowerShell) that generates PCC load balancing with recursive failover for 2 to 6 ISPs on RouterOS v7, with uninstaller and rollback safety net.
 - [MikroTik Domain Filter Script](https://github.com/smkrv/mikrotik-domain-filter-script) - Bash solution for filtering domain lists and creating DNS static entries for RouterOS.
 - [MikroTik Events](https://github.com/osamahfarhan/mikrotik-events) - Scripts that function as event handlers in RouterOS. ⚠️ Potentially inactive
 - [MikroTik RouterOS Online Tools](https://irfannjt.github.io/script/) - Free online tools and script generators for RouterOS.
