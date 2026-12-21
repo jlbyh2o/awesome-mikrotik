@@ -41,6 +41,7 @@ MikroTik provides a range of networking hardware and software solutions. This re
 
 - [Ansible Collection for RouterOS](https://github.com/ansible-collections/community.routeros) - Community maintained Ansible collection for managing MikroTik RouterOS.
 - [Ctrlbit](https://ctrlbit.com/) - Cloud-based management platform for MikroTik devices.
+- [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) - Trace packets through RouterOS firewall rules, test changes offline, and compare configuration snapshots from an MCP client.
 - [Oxidized](https://github.com/ytti/oxidized) - Network device configuration backup tool with support for RouterOS.
 - [RouterFleet](https://hotspotbeacon.com/en/opensource/) - Open source centralized router backup and management system.
 - [TikCTRL](https://tikctrl.com/) - SaaS management platform for MikroTik devices offering automation and monitoring.
