@@ -40,7 +40,7 @@ MikroTik provides a range of networking hardware and software solutions. This re
 ## Management and Automation
 
 - [Ansible Collection for RouterOS](https://github.com/ansible-collections/community.routeros) - Community maintained Ansible collection for managing MikroTik RouterOS.
-- [Ctrlbit](https://ctrlbit.com/) - Cloud-based management platform for MikroTik devices.
+- [MikroRadius](https://mikroradius.com) - Cloud RADIUS, Wi-Fi voucher, and PPPoE management platform for MikroTik RouterOS.
 - [Oxidized](https://github.com/ytti/oxidized) - Network device configuration backup tool with support for RouterOS.
 - [RouterFleet](https://hotspotbeacon.com/en/opensource/) - Open source centralized router backup and management system.
 - [TikCTRL](https://tikctrl.com/) - SaaS management platform for MikroTik devices offering automation and monitoring.
@@ -58,9 +58,9 @@ MikroTik provides a range of networking hardware and software solutions. This re
 
 ## Scripts
 
+- [MikroRadius Tools](https://mikroradius.com/tools) - Free browser-based RouterOS calculators and script generators (burst, walled garden, PCC, PCQ, firewall, v6-to-v7 cheat sheet).
 - [MikroTik Domain Filter Script](https://github.com/smkrv/mikrotik-domain-filter-script) - Bash solution for filtering domain lists and creating DNS static entries for RouterOS.
 - [MikroTik Events](https://github.com/osamahfarhan/mikrotik-events) - Scripts that function as event handlers in RouterOS. ⚠️ Potentially inactive
-- [MikroTik RouterOS Online Tools](https://irfannjt.github.io/script/) - Free online tools and script generators for RouterOS.
 - [MikroTik Scripts Database](https://mikrotik-scripts.github.io/) - Comprehensive database of RouterOS scripts.
 - [MikroTik-Scripts](https://github.com/nymurbd/MikroTik-scripts) - Collection of scripts for MikroTik RouterOS. ⚠️ Potentially inactive
 - [RouterOS Scripts](https://github.com/eworm-de/routeros-scripts) - Collection of scripts for MikroTik RouterOS automation and management.
